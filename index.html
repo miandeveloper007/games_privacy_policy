@@ -107,68 +107,129 @@
 <div class="wrap">
 
   <h1>Privacy Policy</h1>
-  <p class="meta">PlayTable &nbsp;•&nbsp; Effective date: November 6, 2026</p>
+  <p class="meta">PlayTable &nbsp;•&nbsp; Effective date: December 12, 2026</p>
 
   <p>
-    PlayTable ("the app", "we", "us") is a collection of board, card and table
-    games you can play against the device, with someone on the same phone, or
-    with a nearby device (Chess, Checkers, Tic Tac Toe, Four in a Row, Dots &amp;
-    Boxes, Dominoes, Carrom, Table Soccer, Sea Battle, Air Hockey, Memory Match
-    and others). This policy explains what the app collects, who it is shared
-    with, and what is never collected.
+    PlayTable ("the app", "we", "us") is a collection of board, card, table and
+    arcade games. You can play against the device, with someone on the same
+    phone, with a nearby device over Wi-Fi or Bluetooth, or online against
+    another player through our servers.
+  </p>
+  <p>
+    This policy explains what the app collects, where it is kept, who it is
+    shared with, and what is never collected. It replaces the version dated
+    November 6, 2026, which described the app before it had accounts, friends,
+    messages or online play.
   </p>
 
   <div class="card">
-    <strong>Summary:</strong> PlayTable has no user accounts and never asks for
-    your name, email, phone number or location. Your game history and settings
-    stay on your device. The app shows ads and measures app activity: for that,
-    it and the companies listed in Section 6 may use your device's
-    advertising ID and records of what you do in the app. Where the law requires
-    consent for personalised advertising, the app asks before any ad is
-    requested, and you can change that answer at any time in Settings.
+    <strong>Summary:</strong> PlayTable now has accounts and online play, so some
+    of your data leaves your device. Everyone gets a guest account automatically,
+    with a name and picture you choose; you may optionally sign in with Google or
+    with an email address and password. Your profile, progress, friends list and
+    messages to friends are stored on our server so they follow you between
+    devices. The app shows ads and measures app activity, which uses your
+    device's advertising ID. We never ask for your real name, your phone number,
+    your contacts, or your location. Voice chat during a match goes straight to
+    the other player and is never recorded.
   </div>
 
   <h2>1. Data We Do Not Collect</h2>
   <p>The app has no mechanism to collect or receive any of the following:</p>
   <ul>
-    <li>Your name, email address, phone number, or other contact details</li>
-    <li>Any account or sign-in — the app has no user accounts</li>
+    <li>Your real name, your phone number, or a postal address</li>
     <li>Your location. On Android 11 and below the app has to hold the location
         permission before the system will let it scan for Bluetooth devices, which
-        is the only reason it is requested and is explained in Section 8. The app
+        is the only reason it is requested and is explained in Section 11. The app
         never asks the system where you are, and no location reaches us or anyone
         else.</li>
-    <li>Photos, camera, or microphone data</li>
-    <li>Contacts, calendar, SMS, call logs, or files on your device</li>
-    <li>Card numbers or bank details — see Section 5 on purchases</li>
+    <li>Photos or files on your device</li>
+    <li>Contacts, calendar, SMS, or call logs</li>
+    <li>Card numbers or bank details — see Section 8 on purchases</li>
+    <li>Any recording of your voice. The microphone is used only for live voice
+        chat during an online match, which goes straight to the other player.
+        Nothing is recorded, stored, or sent to us. See Section 5.</li>
   </ul>
   <p>
-    The display name you choose in the app is yours to invent; nothing checks it,
-    and it is only sent to another device if you start a Nearby Play match
-    (Section 7).
+    An email address is collected only if you choose to create an account with
+    one. It is held by Google's Firebase Authentication, not by us: our own
+    server records only that your account uses a password or a Google sign-in,
+    and whether that address has been verified. It never stores the address
+    itself.
   </p>
 
-  <h2>2. Data Stored Only On Your Device</h2>
+  <h2>2. Your PlayTable Account</h2>
   <p>
-    This information never leaves your device, except where a section below says
-    otherwise:
+    The app creates a <strong>guest account</strong> for you automatically the
+    first time you open it, so that your progress and your friends list survive
+    reinstalling. You are not asked for anything to get one.
+  </p>
+  <p>You may optionally upgrade it so it is not lost with the device:</p>
+  <ul>
+    <li><strong>Sign in with Google</strong> — Google tells the app your account
+      identifier and, if you have one, your profile picture, which becomes your
+      avatar unless you change it.</li>
+    <li><strong>Email and password</strong> — handled by Firebase Authentication.
+      The address is used to sign you in and to verify the account.</li>
+  </ul>
+  <p>Our server holds the following about your account:</p>
+  <table>
+    <tr><th>Data</th><th>Why</th></tr>
+    <tr>
+      <td>An account identifier, and a short player code such as PT-ABCD1234</td>
+      <td>Identifies you to the app, and is the code you read out so a friend can find you</td>
+    </tr>
+    <tr>
+      <td>Display name and avatar (a picture from our set, or your Google profile picture)</td>
+      <td>What other players see</td>
+    </tr>
+    <tr>
+      <td>Sign-in method, and whether your email is verified</td>
+      <td>Lets you back in, and tells a guest account apart from a permanent one</td>
+    </tr>
+    <tr>
+      <td>Country, as a two-letter code</td>
+      <td>Worked out from the network address your request arrives from, so matchmaking can
+          prefer players near you. The address itself is not stored beyond the ordinary
+          web-server access log described in Section 12.</td>
+    </tr>
+    <tr>
+      <td>Level, experience, daily streak, badges, and per-game wins, losses and draws</td>
+      <td>Your progress, your profile, and the leaderboards</td>
+    </tr>
+    <tr>
+      <td>When the account was created and when it was last seen</td>
+      <td>Shows friends whether you are around, and lets inactive accounts be cleaned up</td>
+    </tr>
+    <tr>
+      <td>Your notification and privacy switches</td>
+      <td>Section 6 and Section 13</td>
+    </tr>
+  </table>
+
+  <h2>3. Data Stored On Your Device</h2>
+  <p>
+    Some data is kept on the phone, either because it belongs only to you or so
+    that a screen can be drawn before the network answers.
   </p>
   <table>
     <tr><th>Data</th><th>Purpose</th><th>Where it's stored</th></tr>
     <tr>
-      <td>Display name &amp; avatar</td>
-      <td>Shown to you and, if you start a Nearby Play match, to your opponent</td>
-      <td>Local app storage (DataStore preferences)</td>
-    </tr>
-    <tr>
-      <td>Game statistics (wins, losses, draws, streaks, personal bests)</td>
-      <td>Your play history and per-game stats</td>
-      <td>Local on-device database (SQLite/Room)</td>
-    </tr>
-    <tr>
       <td>App preferences (sound, music, haptics, theme, board and piece skins)</td>
       <td>Remembers your chosen settings</td>
       <td>Local app storage (DataStore preferences)</td>
+    </tr>
+    <tr>
+      <td>Game statistics and match history</td>
+      <td>Your play history and per-game stats, including games played offline</td>
+      <td>Local on-device database (SQLite/Room)</td>
+    </tr>
+    <tr>
+      <td>A copy of recent messages with each friend</td>
+      <td>So a conversation opens instantly instead of showing an empty screen, and is still
+          readable on a bad connection. The server's copy is the original; this one is a cache
+          and is rebuilt from it.</td>
+      <td>Local on-device database (SQLite/Room)</td>
     </tr>
     <tr>
       <td>Subscription status and the purchase token Google returns for it</td>
@@ -187,7 +248,92 @@
     Google and controlled by your device's backup settings, not by us.
   </p>
 
-  <h2>3. Advertising</h2>
+  <h2>4. Friends and Messages</h2>
+  <p>
+    You can add other players as friends by searching for their display name or
+    player code, and message them. This runs through our server, because a
+    message has to reach somebody whose phone is not currently connected.
+  </p>
+  <p>Our server stores:</p>
+  <ul>
+    <li>Who is friends with whom, and when they became friends</li>
+    <li>Friend requests that are waiting, and who sent them</li>
+    <li>The messages in each conversation, including gifts, with the time each was sent</li>
+    <li>How far each person has read in a conversation, so unread counts work</li>
+    <li>Players you have blocked</li>
+  </ul>
+  <p>
+    <strong>Messages are not end-to-end encrypted.</strong> They travel over an
+    encrypted connection (HTTPS) and are stored on our server, where they can be
+    read by us if we need to act on a report of abuse. Please do not send anything
+    private or sensitive through PlayTable chat.
+  </p>
+  <p>
+    Messages are automatically checked against a list of blocked and flagged
+    words. A blocked message is refused; a flagged one is delivered and marked for
+    review. See Section 10.
+  </p>
+  <p>
+    Whether other players are shown as you being online, and whether players who
+    are not already your friends may send you a request, are both switches in
+    <strong>Settings</strong>. Turning off "Show when I am online" makes you appear
+    offline to everyone, including your friends.
+  </p>
+
+  <h2>5. Online Play, Voice and In-Match Chat</h2>
+  <p>
+    An online match is arranged by our server and then, where it can be, played
+    directly between the two devices.
+  </p>
+  <ul>
+    <li><strong>Matchmaking and invitations</strong> go through our server, which
+      records that a match happened, which game it was, who played, who won, and
+      how long it lasted. That record is kept because it is also the other
+      player's history and their win record.</li>
+    <li><strong>Making the direct connection</strong> requires each device to
+      learn the public network address the other appears at. The app asks a public
+      STUN server run by Google
+      (<code>stun.l.google.com</code>) for its own, and the two addresses are
+      exchanged through our server. <strong>This means the player you are matched
+      with can see your device's IP address for the length of the match.</strong>
+      That is how any direct connection works, and it is the same for you and for
+      them.</li>
+    <li><strong>Voice chat</strong> is carried on that direct connection and is
+      encrypted between the two devices. Our server cannot hear it and nothing is
+      recorded, by us or by anyone else. Your microphone starts <strong>off</strong>
+      in every match and is opened only when you turn it on. You can mute the
+      other player at any time, and they are not told.</li>
+    <li><strong>Chat during a match</strong> also goes directly to the other
+      device and is not stored on our server. It is gone when the match ends.
+      This is different from messaging a friend, which is Section 4.</li>
+  </ul>
+
+  <h2>6. Notifications</h2>
+  <p>
+    The app can notify you when a friend sends a message, asks to be friends, or
+    invites you to play. This uses <strong>Firebase Cloud Messaging</strong>,
+    Google's notification service.
+  </p>
+  <ul>
+    <li>Your device is issued a notification address (a token) by Google, which the
+      app sends to our server so a notification can be delivered to it. It is
+      stored with your account and replaced whenever Google reissues it.</li>
+    <li>A notification carries the sender's display name and a short preview of
+      the message, so it appears on your lock screen.</li>
+    <li>Nothing is sent while you are looking at the app: the server knows whether
+      the app is in front of you and stays quiet when it is.</li>
+    <li>Each of the three kinds has its own switch in <strong>Settings</strong>,
+      and the switch is held on the server, so turning one off stops the
+      notification being sent rather than hiding it after it arrives.</li>
+    <li>You can also turn notifications off entirely in Android Settings → Apps →
+      PlayTable → Notifications.</li>
+  </ul>
+  <p>
+    Signing out removes your device's notification address from your account, so
+    the phone stops receiving notifications for it.
+  </p>
+
+  <h2>7. Advertising</h2>
   <p>
     PlayTable is free and shows ads. Ads are delivered through <strong>Google
     AdMob</strong>, and an individual ad may be filled by Google or by another ad
@@ -223,13 +369,26 @@
     your advertising ID for all apps in Android Settings → Privacy → Ads.
   </p>
 
-  <h2>4. Analytics, Crash Reporting and Remote Configuration</h2>
+  <h2>8. Purchases and Subscriptions</h2>
+  <p>
+    PlayTable offers an optional <strong>Premium Pro</strong> subscription that
+    removes ads. Purchases are handled entirely by <strong>Google Play
+    Billing</strong>:
+  </p>
+  <ul>
+    <li>Payment is taken by Google. <strong>The app never sees or stores your card, bank or billing details.</strong></li>
+    <li>The app asks Google whether your account owns an active subscription and stores that answer, and the purchase token Google issues, on your device.</li>
+    <li>The fact that a subscription was bought, and its price and currency, is reported to Firebase Analytics and to Meta (Section 12) as a conversion event.</li>
+    <li>You can view, change or cancel the subscription in the Google Play Store, under <strong>Payments &amp; subscriptions → Subscriptions</strong>.</li>
+  </ul>
+
+  <h2>9. Analytics, Crash Reporting and Remote Configuration</h2>
   <p>The app uses three Google services to understand how it is working:</p>
   <table>
     <tr><th>Service</th><th>What it receives</th></tr>
     <tr>
       <td><strong>Firebase Analytics</strong></td>
-      <td>Events describing app activity: which game you opened and in which mode (against the device, two players on one phone, or nearby play), when an ad was shown and what it earned, and when a subscription was bought. Each event carries an app-instance identifier and standard device information, not your identity.</td>
+      <td>Events describing app activity: which game you opened and in which mode (against the device, two players on one phone, nearby play, or online), when an ad was shown and what it earned, and when a subscription was bought. Each event carries an app-instance identifier and standard device information, not your identity.</td>
     </tr>
     <tr>
       <td><strong>Firebase Crashlytics</strong></td>
@@ -241,74 +400,53 @@
     </tr>
   </table>
 
-  <h2>5. Purchases and Subscriptions</h2>
+  <h2>10. Safety, Moderation and Enforcement</h2>
   <p>
-    PlayTable offers an optional <strong>Premium Pro</strong> subscription that
-    removes ads. Purchases are handled entirely by <strong>Google Play
-    Billing</strong>:
+    Because PlayTable now lets you talk to people you have not met, it has to be
+    able to act when somebody behaves badly.
   </p>
   <ul>
-    <li>Payment is taken by Google. <strong>The app never sees or stores your card, bank or billing details.</strong></li>
-    <li>The app asks Google whether your account owns an active subscription and stores that answer, and the purchase token Google issues, on your device.</li>
-    <li>The fact that a subscription was bought, and its price and currency, is reported to Firebase Analytics and to Meta (Section 6) as a conversion event.</li>
-    <li>You can view, change or cancel the subscription in the Google Play Store, under <strong>Payments &amp; subscriptions → Subscriptions</strong>.</li>
+    <li><strong>Reporting.</strong> You can report another player for abuse,
+      harassment, cheating or spam. A report records who reported whom, the
+      reason, any note you add, the match it relates to, and the messages
+      complained of. Reports are read by us.</li>
+    <li><strong>Blocking.</strong> Blocking somebody stops them messaging or
+      inviting you. The block is stored against your account.</li>
+    <li><strong>Word filtering.</strong> Messages are checked automatically
+      against a list of blocked and flagged terms, as described in Section 4.</li>
+    <li><strong>Sanctions.</strong> An account can be muted or suspended. The
+      sanction, its reason and its expiry are stored against the account.</li>
+    <li><strong>Recognising a device.</strong> The app generates a random
+      identifier for its own installation and sends it with your account. It is
+      <strong>not</strong> your device's hardware ID, your advertising ID, or
+      anything that identifies the phone to anybody else. It exists so that
+      somebody suspended for abuse cannot simply make a new account on the same
+      phone, which is why this identifier is kept even after an account is
+      deleted.</li>
   </ul>
 
-  <h2>6. Data Shared With Third Parties</h2>
-  <p>We do not sell your data. It is shared with these companies only:</p>
-  <table>
-    <tr><th>Company</th><th>What is shared</th><th>Their policy</th></tr>
-    <tr>
-      <td><strong>Google</strong> (AdMob, Firebase, Play)</td>
-      <td>Advertising ID, approximate location from IP, device and app info, ad activity, app-activity events, crash reports, subscription state</td>
-      <td><a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a></td>
-    </tr>
-    <tr>
-      <td><strong>Meta</strong></td>
-      <td>Advertising ID, Play install referrer, device and app info, app installs and opens, game started, first completed match, subscription purchases</td>
-      <td><a href="https://www.facebook.com/about/privacy" rel="noopener">facebook.com/about/privacy</a></td>
-    </tr>
-    <tr>
-      <td><strong>Liftoff Monetize</strong> (Liftoff Mobile, Inc., formerly Vungle)</td>
-      <td>For the ads it serves: advertising ID, approximate location from IP, device and app info, ad activity</td>
-      <td><a href="https://liftoff.ai/privacy-policy/" rel="noopener">liftoff.ai/privacy-policy</a></td>
-    </tr>
-    <tr>
-      <td><strong>Other AdMob mediation networks</strong></td>
-      <td>For the ads they serve: advertising ID, approximate location from IP, device and app info, ad activity</td>
-      <td><a href="https://support.google.com/admob/answer/9012903" rel="noopener">Ad technology partners</a></td>
-    </tr>
-  </table>
-  <p>
-    Your consent answer from Section 3 governs whether your advertising ID is
-    shared with any of them.
-  </p>
-
-  <h2>7. Nearby Play (Local Multiplayer)</h2>
-  <p>
-    Nearby Play lets two devices on the same Wi-Fi network, or within Bluetooth
-    range of each other, connect directly to play a match. There is no server in
-    between, and we never see any of it. When you use this feature:
-  </p>
-  <ul>
-    <li>Your chosen display name and the game you want to play are sent directly, device to device, to the opponent you connect with.</li>
-    <li>Your device likewise receives the opponent's display name and their moves during the match.</li>
-    <li>This exchange happens only over your local network or Bluetooth link, and only for the length of the session. It is not stored on any server, by us or anyone else, and is gone once the match ends.</li>
-    <li>While the app is open, and only while it is open, it broadcasts a short Bluetooth LE signal saying that a player here is available to play. That stops the moment you put the app in the background, close it, or turn Bluetooth off. Listening for other players is narrower still: it runs only while the Nearby Play screen is open. Your phone is never made visible to Bluetooth devices in general.</li>
-    <li>That signal carries two things: a random number identifying this installation, and the display name you chose in the app, so the person across the room can tell which player is you. The random number is not derived from your phone's hardware, and your phone's own Bluetooth name is not used or sent. Neither reaches us or anyone but the nearby device. The random number exists only to recognise that a player found over Wi-Fi and the same player found over Bluetooth are one person rather than two.</li>
-    <li>The app only sees devices running PlayTable: the filtering is done by the Bluetooth radio against this app's own identifier, so other phones, headsets and accessories nearby are never reported to it. It does not pair with anything, and it never connects to a device you have not chosen to invite or accept.</li>
-  </ul>
-
-  <h2>8. Permissions Used and Why</h2>
+  <h2>11. Permissions Used and Why</h2>
   <table>
     <tr><th>Permission</th><th>Why it's needed</th></tr>
     <tr>
       <td><code>INTERNET</code></td>
-      <td>Requesting ads, analytics and crash reports, checking your subscription with Google Play, and opening a direct connection to a nearby device for Nearby Play.</td>
+      <td>Accounts, online play, friends and messages, ads, analytics and crash reports, checking your subscription with Google Play, and opening a direct connection to another device.</td>
+    </tr>
+    <tr>
+      <td><code>POST_NOTIFICATIONS</code> (Android 13+)</td>
+      <td>Showing the notifications described in Section 6. The app asks for it the first time you open your friends list, and everything else works if you decline.</td>
+    </tr>
+    <tr>
+      <td><code>RECORD_AUDIO</code></td>
+      <td>Voice chat during an online match, and only while you have your microphone turned on. The app asks for it the first time you turn the microphone on, never at startup. Nothing is recorded. See Section 5.</td>
+    </tr>
+    <tr>
+      <td><code>MODIFY_AUDIO_SETTINGS</code></td>
+      <td>Routing match audio to the earpiece or the speaker while voice chat is open, the same way a call does.</td>
     </tr>
     <tr>
       <td><code>com.google.android.gms.permission.AD_ID</code></td>
-      <td>Access to the device's resettable advertising ID, used by AdMob, Meta and Liftoff Monetize as described in Sections 3 and 6. Subject to your consent where consent is required.</td>
+      <td>Access to the device's resettable advertising ID, used by AdMob, Meta and Liftoff Monetize as described in Sections 7 and 12. Subject to your consent where consent is required.</td>
     </tr>
     <tr>
       <td><code>com.amazon.privacypass.ATTEST</code></td>
@@ -347,52 +485,148 @@
     </tr>
   </table>
   <p>
-    The app does <strong>not</strong> request camera, microphone, contacts,
-    storage, or SMS/call permissions, and does not request location on Android 12
-    or newer. Bluetooth is used only while the Nearby Play screen is open, only to
-    find other people running this app and connect to the one you choose. The app
-    never pairs with a device itself, and never makes your phone discoverable to
-    Bluetooth devices in general.
+    The app does <strong>not</strong> request camera, contacts, storage, or
+    SMS/call permissions, and does not request location on Android 12 or newer.
+    Joining a match by QR code uses Google Play Services' own scanner, which opens
+    its own screen and needs no camera permission from this app; the app receives
+    only the room code that was scanned.
   </p>
 
-  <h2>9. Children's Privacy</h2>
+  <h2>12. Data Shared With Third Parties</h2>
+  <p>We do not sell your data. It is shared with these companies only:</p>
+  <table>
+    <tr><th>Company</th><th>What is shared</th><th>Their policy</th></tr>
+    <tr>
+      <td><strong>Google</strong> (AdMob, Firebase, Play)</td>
+      <td>Advertising ID, approximate location from IP, device and app info, ad activity, app-activity events, crash reports, subscription state. Through Firebase Authentication: your sign-in details, including your email address if you created an account with one. Through Firebase Cloud Messaging: your device's notification address and the text of the notification. Through its public STUN server: your device's network address while an online match is being set up.</td>
+      <td><a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a></td>
+    </tr>
+    <tr>
+      <td><strong>Meta</strong></td>
+      <td>Advertising ID, Play install referrer, device and app info, app installs and opens, game started, first completed match, subscription purchases</td>
+      <td><a href="https://www.facebook.com/about/privacy" rel="noopener">facebook.com/about/privacy</a></td>
+    </tr>
+    <tr>
+      <td><strong>Liftoff Monetize</strong> (Liftoff Mobile, Inc., formerly Vungle)</td>
+      <td>For the ads it serves: advertising ID, approximate location from IP, device and app info, ad activity</td>
+      <td><a href="https://liftoff.ai/privacy-policy/" rel="noopener">liftoff.ai/privacy-policy</a></td>
+    </tr>
+    <tr>
+      <td><strong>Other AdMob mediation networks</strong></td>
+      <td>For the ads they serve: advertising ID, approximate location from IP, device and app info, ad activity</td>
+      <td><a href="https://support.google.com/admob/answer/9012903" rel="noopener">Ad technology partners</a></td>
+    </tr>
+    <tr>
+      <td><strong>Cloudflare</strong></td>
+      <td>Sits in front of our server. It sees the network address of every request in order to pass it on and to block attacks, and tells our server which country that address is in.</td>
+      <td><a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">cloudflare.com/privacypolicy</a></td>
+    </tr>
+    <tr>
+      <td><strong>Other players</strong></td>
+      <td>Your display name, avatar, player code, level, country, badges and win record are visible to players you are matched with or who find you by code. During an online match, your device's network address is visible to your opponent, as explained in Section 5.</td>
+      <td>—</td>
+    </tr>
+  </table>
+  <p>
+    Your consent answer from Section 7 governs whether your advertising ID is
+    shared with the advertising companies above.
+  </p>
+  <p>
+    Our own server is operated by us on rented infrastructure. Access logs kept by
+    that server and by Cloudflare contain network addresses and are retained only
+    as long as needed to investigate faults and abuse.
+  </p>
+
+  <h2>13. Nearby Play (Local Multiplayer)</h2>
+  <p>
+    Nearby Play lets two devices on the same Wi-Fi network, or within Bluetooth
+    range of each other, connect directly to play a match. There is no server in
+    between, and we never see any of it. When you use this feature:
+  </p>
+  <ul>
+    <li>Your chosen display name and the game you want to play are sent directly, device to device, to the opponent you connect with.</li>
+    <li>Your device likewise receives the opponent's display name and their moves during the match.</li>
+    <li>This exchange happens only over your local network or Bluetooth link, and only for the length of the session. It is not stored on any server, by us or anyone else, and is gone once the match ends.</li>
+    <li>While the app is open, and only while it is open, it broadcasts a short Bluetooth LE signal saying that a player here is available to play. That stops the moment you put the app in the background, close it, or turn Bluetooth off. Listening for other players is narrower still: it runs only while the Nearby Play screen is open. Your phone is never made visible to Bluetooth devices in general.</li>
+    <li>That signal carries two things: a random number identifying this installation, and the display name you chose in the app, so the person across the room can tell which player is you. The random number is not derived from your phone's hardware, and your phone's own Bluetooth name is not used or sent. Neither reaches us or anyone but the nearby device. The random number exists only to recognise that a player found over Wi-Fi and the same player found over Bluetooth are one person rather than two.</li>
+    <li>The app only sees devices running PlayTable: the filtering is done by the Bluetooth radio against this app's own identifier, so other phones, headsets and accessories nearby are never reported to it. It does not pair with anything, and it never connects to a device you have not chosen to invite or accept.</li>
+  </ul>
+
+  <h2>14. Children's Privacy</h2>
   <p>
     PlayTable is not directed to children under 13, and we do not knowingly
-    collect personal information from them. Because the app shows advertising and
-    uses an advertising ID, it is intended for a general audience rather than for
-    children.
+    collect personal information from them. The app shows advertising, uses an
+    advertising ID, and lets players message and talk to people they have not met,
+    so it is intended for a general audience rather than for children.
   </p>
   <p>
-    If you believe a child has used the app and you would like the associated
-    advertising identifier dealt with, contact us at the address in Section 12.
-    You can also clear the app's data or reset the device's advertising ID at any
-    time, as described in Sections 3 and 10.
+    If you believe a child has used the app, contact us at the address in Section
+    17 and we will delete the account and the data associated with it. You can
+    also delete the account from inside the app, clear the app's data, or reset
+    the device's advertising ID at any time, as described in Sections 7 and 15.
   </p>
 
-  <h2>10. Your Choices and Data Deletion</h2>
+  <h2>15. Your Choices and Data Deletion</h2>
   <ul>
+    <li><strong>Who may contact you:</strong> Settings has switches for friend
+      requests from people you do not know, friend-request notifications, game
+      invitations, messages, and whether you are shown as online.</li>
+    <li><strong>Blocking:</strong> block any player from their profile to stop
+      them messaging or inviting you.</li>
     <li><strong>Advertising consent:</strong> Settings → Ad Privacy Options, where the consent form applies to you.</li>
     <li><strong>Advertising ID:</strong> reset or delete it for all apps in Android Settings → Privacy → Ads.</li>
     <li><strong>App data on your device:</strong> use <strong>Reset Data</strong> in the app's Settings, or Android Settings → Apps → PlayTable → Storage → Clear Data.</li>
-    <li><strong>Everything:</strong> uninstalling the app removes all data stored on your device.</li>
     <li><strong>Subscription:</strong> manage or cancel it in the Google Play Store.</li>
-    <li><strong>Data already sent to Google or Meta:</strong> those companies hold it under their own policies, linked in Section 6, and each offers its own controls and deletion routes. We can ask them to delete data associated with your device on request — write to us at the address below.</li>
+    <li><strong>Data already sent to Google or Meta:</strong> those companies hold it under their own policies, linked in Section 12, and each offers its own controls and deletion routes. We can ask them to delete data associated with your device on request — write to us at the address below.</li>
   </ul>
 
-  <h2>11. Changes to This Policy</h2>
+  <h3>Deleting your account</h3>
+  <p>
+    <strong>Settings → Delete account</strong> closes your account. The full
+    procedure, and what is kept, is set out on the
+    <a href="account-deletion.html">Account &amp; Data Deletion</a> page. In short:
+  </p>
+  <ul>
+    <li>Your display name and your picture are erased immediately and replaced
+      with "Deleted player". Your country is erased.</li>
+    <li>You stop appearing in searches, you are shown as offline to everyone, no
+      one can send you a request, and you receive no further notifications.</li>
+    <li>Your friendships, your friend requests and the account itself can no
+      longer be used.</li>
+    <li><strong>Records of matches you played, and the messages you sent to other
+      people, are not erased.</strong> They are also the other player's history
+      and the other person's conversation, and deleting them would rewrite
+      somebody else's win record or remove half of a conversation they are
+      entitled to keep. Those rows name an account that no longer resolves to
+      anybody.</li>
+    <li>The installation identifier described in Section 10 is kept, so that a
+      suspension cannot be escaped by deleting an account and making a new one.</li>
+  </ul>
+  <p>
+    If you want more than this — for example the removal of a particular message
+    you sent — write to us at the address in Section 17 and we will deal with it
+    individually.
+  </p>
+  <p>
+    Uninstalling the app removes everything stored on your device, but does not
+    delete your account. Delete the account first if that is what you want.
+  </p>
+
+  <h2>16. Changes to This Policy</h2>
   <p>
     If this policy changes, the updated version will be posted at this same URL
     with a revised effective date.
   </p>
 
-  <h2>12. Contact Us</h2>
+  <h2>17. Contact Us</h2>
   <p>
-    If you have questions about this privacy policy, contact:
+    If you have questions about this privacy policy, want your data deleted, or
+    want to report a safety concern, contact:
     <a href="mailto:miandeveloper007@gmail.com">miandeveloper007@gmail.com</a>
   </p>
 
   <footer>
-    <span class="pill">Effective November 6, 2026</span>
+    <span class="pill">Effective December 12, 2026</span>
   </footer>
 
 </div>
